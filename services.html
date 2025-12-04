@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Afriktexia</title>
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D4A853',
+                        secondary: '#1a1a2e',
+                        accent: '#e8b923',
+                        dark: '#0f0f1a',
+                        teal: '#1a4a4a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white">
+    <div class="preloader"><div class="loader"></div></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                    <span class="text-xl font-bold hidden sm:block">
+                        <span class="text-teal">AFRIK</span><span class="text-primary">TEXIA</span>
+                    </span>
+                </a>
+                
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-300 font-medium">Home</a>
+                    <a href="services.html" class="nav-link text-white font-medium active">Services</a>
+                    <a href="projects.html" class="nav-link text-gray-300 font-medium">Projects</a>
+                    <a href="about.html" class="nav-link text-gray-300 font-medium">About Us</a>
+                    <a href="shop.html" class="nav-link text-gray-300 font-medium">Shop</a>
+                    <a href="blog.html" class="nav-link text-gray-300 font-medium">Blog</a>
+                    <a href="contact.html" class="nav-link text-gray-300 font-medium">Contact</a>
+                </div>
+                
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="contact.html" class="btn-primary text-sm">Get Quote <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                
+                <button id="mobileMenuBtn" class="lg:hidden text-white p-2">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div id="mobileMenu" class="mobile-menu fixed top-0 left-0 w-full h-screen bg-dark lg:hidden z-50">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-10">
+                    <a href="index.html" class="flex items-center gap-3">
+                        <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                    </a>
+                    <button id="closeMobileMenu" class="text-white"><i class="fas fa-times text-2xl"></i></button>
+                </div>
+                <div class="flex flex-col space-y-6">
+                    <a href="index.html" class="text-xl text-gray-300">Home</a>
+                    <a href="services.html" class="text-xl text-white">Services</a>
+                    <a href="projects.html" class="text-xl text-gray-300">Projects</a>
+                    <a href="about.html" class="text-xl text-gray-300">About Us</a>
+                    <a href="shop.html" class="text-xl text-gray-300">Shop</a>
+                    <a href="blog.html" class="text-xl text-gray-300">Blog</a>
+                    <a href="contact.html" class="text-xl text-gray-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header pt-32 pb-20">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <span class="section-badge reveal">OUR SERVICES</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mt-4 reveal delay-100">
+                Complete <span class="gradient-text">Textile Solutions</span>
+            </h1>
+            <p class="text-gray-400 text-lg mt-6 max-w-2xl mx-auto reveal delay-200">
+                From design to delivery, we provide end-to-end textile manufacturing services with unmatched quality.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 mb-20">
+                <!-- Service 1 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start reveal">
+                    <div class="w-full md:w-1/2 h-64 rounded-2xl overflow-hidden">
+                        <img src="assets/dye.webp" alt="Fabric Dyeing" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1">
+                        <div class="icon-box mb-4 w-14 h-14">
+                            <i class="fas fa-fill-drip text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Fabric Dyeing Technology</h3>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            Although modern technologies are evolving, mastery of dyeing remains essential. We manage the coloring of your fabrics to ensure uniform, stable, and durable shades, including Pantone matching. Our processes are optimized for durability and resistance to fading.
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Pantone Color Matching</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Fade-Resistant Dyes</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Eco-Friendly Options</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start reveal delay-100">
+                    <div class="w-full md:w-1/2 h-64 rounded-2xl overflow-hidden">
+                        <img src="assets/nature.webp" alt="Natural Fibers" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1">
+                        <div class="icon-box mb-4 w-14 h-14">
+                            <i class="fas fa-leaf text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Natural Fiber Textiles</h3>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            In line with our ethical and sustainable commitment, we specialize in supplying and processing textiles made from natural fibers (cotton, linen, hemp). We favor regional and sustainable supply chains.
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> 100% Organic Cotton</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Sustainable Linen</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Hemp Textiles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start reveal delay-200">
+                    <div class="w-full md:w-1/2 h-64 rounded-2xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600" alt="Printing" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1">
+                        <div class="icon-box mb-4 w-14 h-14">
+                            <i class="fas fa-print text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Printing Services</h3>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            Screen printing, digital printing, or sublimation printing. Vibrant colors and durable prints for all your fabrics. We offer the latest printing technologies for stunning results.
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Screen Printing</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Digital Printing</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Sublimation Printing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start reveal delay-300">
+                    <div class="w-full md:w-1/2 h-64 rounded-2xl overflow-hidden">
+                        <img src="assets/stic.jpg" alt="Stitching" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1">
+                        <div class="icon-box mb-4 w-14 h-14">
+                            <i class="fas fa-cut text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Stitching Unit</h3>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            From prototypes to large production runs. Manufacturing of fashion collections, corporate uniforms, and custom clothing with precision and care.
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Prototype Development</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Mass Production</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Custom Tailoring</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start reveal delay-400">
+                    <div class="w-full md:w-1/2 h-64 rounded-2xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=600" alt="Embroidery" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1">
+                        <div class="icon-box mb-4 w-14 h-14">
+                            <i class="fas fa-tshirt text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Embroidery Services</h3>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            Complex logos, customization. High-precision thread for a premium, durable brand image that stands the test of time.
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Logo Embroidery</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Custom Designs</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Premium Threading</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="flex flex-col md:flex-row gap-8 items-start reveal delay-500">
+                    <div class="w-full md:w-1/2 h-64 rounded-2xl overflow-hidden">
+                        <img src="assets/control.jpg" alt="Quality Control" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="flex-1">
+                        <div class="icon-box mb-4 w-14 h-14">
+                            <i class="fas fa-check-double text-primary text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Quality Control</h3>
+                        <p class="text-gray-400 mb-4 leading-relaxed">
+                            Rigorous quality control and traceability at every step. We ensure your products meet the highest standards before delivery.
+                        </p>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Multi-Stage Inspection</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Full Traceability</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-check text-primary"></i> Quality Certification</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Process -->
+    <section class="py-24 bg-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="section-badge reveal">OUR PROCESS</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mt-4 reveal delay-100">
+                    How We <span class="gradient-text">Work</span>
+                </h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center reveal">
+                    <div class="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-6 text-dark text-2xl font-bold">01</div>
+                    <h3 class="text-xl font-bold mb-3">Consultation & Quote</h3>
+                    <p class="text-gray-400">Detailed analysis of your needs for a transparent quote.</p>
+                </div>
+                
+                <div class="text-center reveal delay-100">
+                    <div class="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-6 text-dark text-2xl font-bold">02</div>
+                    <h3 class="text-xl font-bold mb-3">Prototyping & Validation</h3>
+                    <p class="text-gray-400">Sample creation until full customer validation.</p>
+                </div>
+                
+                <div class="text-center reveal delay-200">
+                    <div class="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-6 text-dark text-2xl font-bold">03</div>
+                    <h3 class="text-xl font-bold mb-3">Production & QC</h3>
+                    <p class="text-gray-400">Manufacturing with rigorous quality control.</p>
+                </div>
+                
+                <div class="text-center reveal delay-300">
+                    <div class="w-20 h-20 bg-gradient-to-br from-primary to-accent rounded-full flex items-center justify-center mx-auto mb-6 text-dark text-2xl font-bold">04</div>
+                    <h3 class="text-xl font-bold mb-3">Delivery & Partnership</h3>
+                    <p class="text-gray-400">Controlled logistics and long-term relationships.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-gradient-to-r from-primary to-accent">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">Ready to Start Your Project?</h2>
+            <p class="text-dark/80 mb-8">Contact us today for a free consultation and quote.</p>
+            <a href="contact.html" class="bg-dark text-white px-8 py-4 rounded-full font-semibold inline-flex items-center gap-2 hover:bg-dark/90 transition-all">
+                Get Free Quote <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-dark border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-4">
+                        <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                        <span class="text-xl font-bold"><span class="text-teal">AFRIK</span><span class="text-primary">TEXIA</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Weaving the future of East African textiles.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary transition-colors">Projects</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Fabric Dyeing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Natural Fibers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Printing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Embroidery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-400"><i class="fas fa-phone text-primary"></i> +250 796 605 755</li>
+                        <li class="flex items-center gap-3 text-gray-400"><i class="fas fa-envelope text-primary"></i> info@afriktexia.com</li>
+                        <li class="flex items-start gap-3 text-gray-400"><i class="fas fa-map-marker-alt text-primary mt-1"></i> Kigali, Rwanda</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2025 Afriktexia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

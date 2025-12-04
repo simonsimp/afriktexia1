@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Afriktexia</title>
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D4A853',
+                        secondary: '#1a1a2e',
+                        accent: '#e8b923',
+                        dark: '#0f0f1a',
+                        teal: '#1a4a4a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white">
+    <div class="preloader"><div class="loader"></div></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                    <span class="text-xl font-bold hidden sm:block"><span class="text-teal">AFRIK</span><span class="text-primary">TEXIA</span></span>
+                </a>
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-300 font-medium">Home</a>
+                    <a href="services.html" class="nav-link text-gray-300 font-medium">Services</a>
+                    <a href="projects.html" class="nav-link text-gray-300 font-medium">Projects</a>
+                    <a href="about.html" class="nav-link text-gray-300 font-medium">About Us</a>
+                    <a href="shop.html" class="nav-link text-gray-300 font-medium">Shop</a>
+                    <a href="blog.html" class="nav-link text-white font-medium active">Blog</a>
+                    <a href="contact.html" class="nav-link text-gray-300 font-medium">Contact</a>
+                </div>
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="contact.html" class="btn-primary text-sm">Get Quote <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                <button id="mobileMenuBtn" class="lg:hidden text-white p-2"><i class="fas fa-bars text-2xl"></i></button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="mobile-menu fixed top-0 left-0 w-full h-screen bg-dark lg:hidden z-50">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-10">
+                    <a href="index.html" class="flex items-center gap-3"><img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img"></a>
+                    <button id="closeMobileMenu" class="text-white"><i class="fas fa-times text-2xl"></i></button>
+                </div>
+                <div class="flex flex-col space-y-6">
+                    <a href="index.html" class="text-xl text-gray-300">Home</a>
+                    <a href="services.html" class="text-xl text-gray-300">Services</a>
+                    <a href="projects.html" class="text-xl text-gray-300">Projects</a>
+                    <a href="about.html" class="text-xl text-gray-300">About Us</a>
+                    <a href="shop.html" class="text-xl text-gray-300">Shop</a>
+                    <a href="blog.html" class="text-xl text-white">Blog</a>
+                    <a href="contact.html" class="text-xl text-gray-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header pt-32 pb-20">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <span class="section-badge reveal">OUR BLOG</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mt-4 reveal delay-100">
+                Latest <span class="gradient-text">News & Insights</span>
+            </h1>
+            <p class="text-gray-400 text-lg mt-6 max-w-2xl mx-auto reveal delay-200">
+                Stay updated with the latest trends, news, and insights from the textile industry.
+            </p>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Categories -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12 reveal">
+                <button class="px-6 py-2 bg-primary text-dark rounded-full font-semibold">All Posts</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">Fashion & Retail</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">Industry Insight</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">News & Analysis</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">Sustainability</button>
+            </div>
+
+            <!-- Featured Post -->
+            <div class="grid lg:grid-cols-2 gap-8 mb-16 reveal">
+                <div class="blog-card h-96 overflow-hidden">
+                    <div class="blog-image h-full">
+                        <img src="assets/team.png" alt="Featured Post" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <span class="section-badge w-fit">Featured</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-4">The Future of Sustainable Textiles in East Africa</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">Discover how African textile manufacturers are leading the way in sustainable fashion, combining traditional craftsmanship with eco-friendly practices.</p>
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-user text-primary text-sm"></i>
+                        </div>
+                        <div>
+                            <p class="font-medium">Afriktexia Team</p>
+                            <p class="text-gray-500 text-sm">December 1, 2025</p>
+                        </div>
+                    </div>
+                    <a href="#" class="text-primary font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
+                        Read Full Article <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Card 1 -->
+                <div class="blog-card reveal">
+                    <div class="blog-image h-56 overflow-hidden">
+                        <img src="assets/gite.png" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="section-badge text-xs">Fashion & Retail</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3 hover:text-primary transition-colors cursor-pointer">
+                            Potential for Exporting Textiles and Fabrics to Africa
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">Exploring the growing opportunities in the African textile export market...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 text-sm"><i class="far fa-calendar mr-1"></i> Sep 14, 2025</span>
+                            <a href="#" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">
+                                Read More <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 2 -->
+                <div class="blog-card reveal delay-100">
+                    <div class="blog-image h-56 overflow-hidden">
+                        <img src="assets/tei.png" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="section-badge text-xs">Industry Insight</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3 hover:text-primary transition-colors cursor-pointer">
+                            The Importance and Future of Smart Textile Industry
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">How technology is revolutionizing the textile manufacturing process...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 text-sm"><i class="far fa-calendar mr-1"></i> Sep 14, 2025</span>
+                            <a href="#" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">
+                                Read More <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 3 -->
+                <div class="blog-card reveal delay-200">
+                    <div class="blog-image h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=600" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="section-badge text-xs">News & Analysis</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3 hover:text-primary transition-colors cursor-pointer">
+                            An In-Depth Look at Fabric Weaving Looms in Textiles
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">Understanding the machinery behind quality fabric production...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 text-sm"><i class="far fa-calendar mr-1"></i> Jul 31, 2025</span>
+                            <a href="#" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">
+                                Read More <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 4 -->
+                <div class="blog-card reveal">
+                    <div class="blog-image h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?w=600" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="section-badge text-xs">Sustainability</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3 hover:text-primary transition-colors cursor-pointer">
+                            Eco-Friendly Dyeing: Our Commitment to the Environment
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">How we reduce water usage and chemical waste in our dyeing processes...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 text-sm"><i class="far fa-calendar mr-1"></i> Jul 15, 2025</span>
+                            <a href="#" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">
+                                Read More <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 5 -->
+                <div class="blog-card reveal delay-100">
+                    <div class="blog-image h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="section-badge text-xs">Fashion & Retail</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3 hover:text-primary transition-colors cursor-pointer">
+                            African Fashion Week: Trends to Watch in 2025
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">The most exciting patterns and styles emerging from African designers...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 text-sm"><i class="far fa-calendar mr-1"></i> Jun 28, 2025</span>
+                            <a href="#" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">
+                                Read More <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Card 6 -->
+                <div class="blog-card reveal delay-200">
+                    <div class="blog-image h-56 overflow-hidden">
+                        <img src="assets/stic.jpg" alt="Blog Post" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <span class="section-badge text-xs">Industry Insight</span>
+                        <h3 class="text-xl font-bold mt-3 mb-3 hover:text-primary transition-colors cursor-pointer">
+                            Corporate Uniform Design: Best Practices Guide
+                        </h3>
+                        <p class="text-gray-400 text-sm mb-4 line-clamp-2">Creating professional uniforms that represent your brand identity...</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 text-sm"><i class="far fa-calendar mr-1"></i> Jun 10, 2025</span>
+                            <a href="#" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:gap-2 transition-all">
+                                Read More <i class="fas fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More -->
+            <div class="text-center mt-12 reveal">
+                <button class="btn-secondary">
+                    Load More Articles <i class="fas fa-spinner ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-gradient-to-r from-primary to-accent">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4">Subscribe to Our Newsletter</h2>
+            <p class="text-dark/70 mb-8">Get the latest articles and industry insights delivered to your inbox.</p>
+            <form class="newsletter-form flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+                <input type="email" placeholder="Enter your email" required class="flex-1 bg-white/20 border-2 border-dark/20 rounded-full px-6 py-4 text-dark placeholder-dark/50 focus:outline-none focus:border-dark transition-colors">
+                <button type="submit" class="bg-dark text-white px-8 py-4 rounded-full font-semibold hover:bg-dark/90 transition-colors">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-dark border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-4">
+                        <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                        <span class="text-xl font-bold"><span class="text-teal">AFRIK</span><span class="text-primary">TEXIA</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Weaving the future of East African textiles.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary transition-colors">Projects</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Categories</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Fashion & Retail</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Industry Insight</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">News & Analysis</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-400"><i class="fas fa-phone text-primary"></i> +250 796 605 755</li>
+                        <li class="flex items-center gap-3 text-gray-400"><i class="fas fa-envelope text-primary"></i> info@afriktexia.com</li>
+                        <li class="flex items-start gap-3 text-gray-400"><i class="fas fa-map-marker-alt text-primary mt-1"></i> Kigali, Rwanda</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2025 Afriktexia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

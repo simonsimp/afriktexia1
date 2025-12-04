@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Afriktexia</title>
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D4A853',
+                        secondary: '#1a1a2e',
+                        accent: '#e8b923',
+                        dark: '#0f0f1a',
+                        teal: '#1a4a4a',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dark text-white">
+    <div class="preloader"><div class="loader"></div></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3">
+                    <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                    <span class="text-xl font-bold hidden sm:block"><span class="text-teal">AFRIK</span><span class="text-primary">TEXIA</span></span>
+                </a>
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-300 font-medium">Home</a>
+                    <a href="services.html" class="nav-link text-gray-300 font-medium">Services</a>
+                    <a href="projects.html" class="nav-link text-gray-300 font-medium">Projects</a>
+                    <a href="about.html" class="nav-link text-gray-300 font-medium">About Us</a>
+                    <a href="shop.html" class="nav-link text-white font-medium active">Shop</a>
+                    <a href="blog.html" class="nav-link text-gray-300 font-medium">Blog</a>
+                    <a href="contact.html" class="nav-link text-gray-300 font-medium">Contact</a>
+                </div>
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="contact.html" class="btn-primary text-sm">Get Quote <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+                <button id="mobileMenuBtn" class="lg:hidden text-white p-2"><i class="fas fa-bars text-2xl"></i></button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="mobile-menu fixed top-0 left-0 w-full h-screen bg-dark lg:hidden z-50">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-10">
+                    <a href="index.html" class="flex items-center gap-3"><img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img"></a>
+                    <button id="closeMobileMenu" class="text-white"><i class="fas fa-times text-2xl"></i></button>
+                </div>
+                <div class="flex flex-col space-y-6">
+                    <a href="index.html" class="text-xl text-gray-300">Home</a>
+                    <a href="services.html" class="text-xl text-gray-300">Services</a>
+                    <a href="projects.html" class="text-xl text-gray-300">Projects</a>
+                    <a href="about.html" class="text-xl text-gray-300">About Us</a>
+                    <a href="shop.html" class="text-xl text-white">Shop</a>
+                    <a href="blog.html" class="text-xl text-gray-300">Blog</a>
+                    <a href="contact.html" class="text-xl text-gray-300">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header pt-32 pb-20">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <span class="section-badge reveal">OUR SHOP</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mt-4 reveal delay-100">
+                Fabric <span class="gradient-text">Collection</span>
+            </h1>
+            <p class="text-gray-400 text-lg mt-6 max-w-2xl mx-auto reveal delay-200">
+                Browse our premium selection of fabrics and textile products. Quality materials sourced ethically.
+            </p>
+        </div>
+    </section>
+
+    <!-- Shop Grid -->
+    <section class="py-24 bg-secondary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Filter -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12 reveal">
+                <button class="px-6 py-2 bg-primary text-dark rounded-full font-semibold">All Products</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">Cotton</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">Linen</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">African Print</button>
+                <button class="px-6 py-2 bg-dark text-gray-300 rounded-full font-medium hover:bg-primary hover:text-dark transition-all">Technical</button>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="shop-card reveal">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/cotton.webp" alt="Premium Cotton" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-primary text-dark px-3 py-1 rounded-full text-xs font-semibold">Best Seller</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">Cotton</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Premium Cotton Fabric</h3>
+                        <p class="text-gray-400 text-sm mb-4">100% organic cotton, 150cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$12.99<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="shop-card reveal delay-100">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/imigongo.jpg" alt="African Print" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-accent text-dark px-3 py-1 rounded-full text-xs font-semibold">New</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">African Print</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">African Print Wax</h3>
+                        <p class="text-gray-400 text-sm mb-4">Traditional patterns, 120cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$18.50<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="shop-card reveal delay-200">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/cotton.webp" alt="Linen Blend" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">Linen</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Linen Blend Textile</h3>
+                        <p class="text-gray-400 text-sm mb-4">Natural linen mix, 140cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$22.00<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="shop-card reveal delay-300">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/poly.webp" alt="Technical Polyester" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">Technical</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Technical Polyester</h3>
+                        <p class="text-gray-400 text-sm mb-4">Stain-resistant, 160cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$15.75<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="shop-card reveal">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/silk.jpg" alt="Silk Blend" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">Premium</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Silk Blend Fabric</h3>
+                        <p class="text-gray-400 text-sm mb-4">Luxurious silk mix, 135cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$35.00<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="shop-card reveal delay-100">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/cotton.webp" alt="Denim" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-xs font-semibold">Sale</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">Cotton</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Premium Denim</h3>
+                        <p class="text-gray-400 text-sm mb-4">Heavy weight, 150cm width</p>
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <span class="text-2xl font-bold text-primary">$19.99<span class="text-sm text-gray-400">/m</span></span>
+                                <span class="text-sm text-gray-500 line-through ml-2">$24.99</span>
+                            </div>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="shop-card reveal delay-200">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/hemp.jpeg" alt="Hemp Fabric" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">Natural</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Organic Hemp</h3>
+                        <p class="text-gray-400 text-sm mb-4">Eco-friendly, 145cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$28.00<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="shop-card reveal delay-300">
+                    <div class="h-64 relative overflow-hidden">
+                        <img src="assets/tenge.jpeg" alt="Kente Cloth" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-primary text-dark px-3 py-1 rounded-full text-xs font-semibold">Limited</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-primary text-sm font-medium">African Print</span>
+                        <h3 class="font-bold text-lg mt-1 mb-2">Kente Style Cloth</h3>
+                        <p class="text-gray-400 text-sm mb-4">Hand-woven pattern, 110cm width</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-primary">$45.00<span class="text-sm text-gray-400">/m</span></span>
+                            <button class="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary hover:text-dark transition-all">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bulk Orders CTA -->
+            <div class="mt-16 bg-gradient-to-r from-primary/20 to-accent/20 rounded-2xl p-8 md:p-12 text-center reveal">
+                <h3 class="text-2xl md:text-3xl font-bold mb-4">Need Bulk Orders?</h3>
+                <p class="text-gray-400 mb-6 max-w-2xl mx-auto">For large quantity orders, we offer special pricing and customization options. Contact our sales team for a personalized quote.</p>
+                <a href="contact.html" class="btn-primary">
+                    Request Bulk Quote <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-dark border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-4">
+                        <img src="assets/logo.jpg" alt="Afriktexia Logo" class="logo-img">
+                        <span class="text-xl font-bold"><span class="text-teal">AFRIK</span><span class="text-primary">TEXIA</span></span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Weaving the future of East African textiles.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary transition-colors">Projects</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Shop</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Cotton Fabrics</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">African Prints</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Linen Textiles</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Technical Fabrics</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-400"><i class="fas fa-phone text-primary"></i> +250 796 605 755</li>
+                        <li class="flex items-center gap-3 text-gray-400"><i class="fas fa-envelope text-primary"></i> info@afriktexia.com</li>
+                        <li class="flex items-start gap-3 text-gray-400"><i class="fas fa-map-marker-alt text-primary mt-1"></i> Kigali, Rwanda</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2025 Afriktexia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
